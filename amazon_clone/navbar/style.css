@@ -1,0 +1,12 @@
+.nav_bar{
+    background-color: aquamarine;
+    height: 77px;
+    display: flex;
+    justify-content: space-around;
+}
+.logo{
+    background-color: rgb(218, 123, 8);
+    display: flex;
+    justify-content: center;
+    height: 50%;
+}
